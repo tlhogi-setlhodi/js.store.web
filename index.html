@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drip Apparel</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+  
+ 
+</head>
+<body>
+  <header>
+    <h1>Drip Apparel</h1>
+<div id = "userProfile" class = "user-profile" style = "display:none;"></div>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search for items..." onkeyup="searchItems()">
+      <button onclick="performSearch()"><i class="fas fa-search"></i></button>
+    </div>
+
+    <div class="auth" id="authDisplay" onclick="openLogin()">Login / Sign Up</div>
+
+    <div class="cart" onclick="toggleCart()">
+      <i class="fas fa-shopping-cart fa-lg"></i>
+      <span class="cart-count" id="cartCount"></span>
+      <div class="cart-dropdown" id="cartDropdown">
+        <div id="cartItems"></div>
+          
+  <div id="cart-items"></div>
+  <p id="cartTotal">Total: R0.00</p>
+  <button onclick="clearCart()">Clear Cart</button>
+   <button onclick="processPayment()">Pay Now</button>
+   
+        <p>Total: R<span id="cartTotal">0.00</span></p>
+      </div>
+    </div>
+  </header>
+
+
+  <div class="categories" id="shopPage">
+    <div class="category-card" >
+      <h3>Tops</h3>
+      <img src="images/Tops.png" alt="Tops" class="category-image">
+      <button onclick = "window.location.href = 'tops.html'">View Category</button>
+
+    </div>
+    <div class="category-card">
+      <h3>Bottoms</h3>
+      <img src="images/Bottoms.png" alt="Bottoms" class="category-image">
+      <button onclick = "window.location.href = 'bottoms.html'">View Category</button>
+
+    </div>
+    <div class="category-card" >
+      <h3>Jackets & Coats</h3>
+      <img src="images/jackets.png" alt="Jackets & Coats" class="category-image">
+      <button onclick = "window.location.href = 'jacketscoats.html'">View Category</button>
+    </div>
+  </div>
+
+ <!-- Products Grid (initially hidden) -->
+  <div class="products-grid" id="productsGrid">
+    <button class="back-btn" onclick="backToCategories()">← Back to Categories</button>
+ 
+
+  <div class="login-overlay" id="loginOverlay">
+    <div class="login-container" id="loginPage">
+    <span class="close-btn" onclick="closeLogin()">&times;</span>
+    <h2>Login</h2>
+    <input type="text" placeholder="Username" id="username" />
+    <input type="password" placeholder="Password" id="password" />
+    <button onclick="submitLogin()">Log In</button>
+    <a href="#">Forgot Account?</a>
+    <a href="signup.html">Create New Account</a>
+    
+    
+      </div>
+  <div class="signup-container" id="signupPage" style="display: none;">
+  <h2>Create Account</h2>
+  <input type="text" placeholder="First Name" id="firstName" />
+  <input type="text" placeholder="Last Name" id="lastName" />
+  <input type="email" placeholder="Email Address" id="email" />
+  <input type="password" placeholder="Create Password" id="newPassword" />
+  <button onclick="submitSignup()">Sign Up</button>
+  <a href="signup.html" onclick="backToLogin()">Back to Login</a>
+</div>
+
+  </div>
+
+<!--Footer-->
+
+<!-- Cart Display -->
+<div style="background:#f0f0f0; padding:15px; margin-top:30px; border-radius:10px;">
+  <h3>Your Cart</h3>
+  <div id="cart-items"></div>
+  <p id="cart-total">Total: R0.00</p>
+  <button onclick="clearCart()">Clear Cart</button>
+</div>
+
+<!-- Payment Section -->
+
+<div style="background:#e0e0e0; padding:15px; margin-top:30px; border-radius:10px;">
+  <h3>Payment</h3>
+  <input type="text" id="cardName" placeholder="Name on Card" /><br/>
+  <input type="text" id="cardNumber" placeholder="Card Number" /><br/>
+  <input type="text" id="cardCVV" placeholder="CVV" /><br/><br/>
+  <button onclick="processPayment()">Pay Now</button>
+</div>
+
+<footer class = "store-footer">
+  <div class = "footer-links">
+    <a href = "#"> FAQS</a>
+     <a href = "#"> Contacts</a>
+  </div>
+  <div class = "social-media">
+    <a href = "#">Facebook</a>
+    <a href = "#">Instagram</a>
+    <a href = "#">Tiktok</a>
+  </div>
+
+   <div class = "newsletter">
+    <input type = "email" placeholder = "subscribe to our newsletter">
+    <button>Subscribe</button>
+  </div>
+</footer>
+
+  <script>
+  window.onload = updateCart;
+</script>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

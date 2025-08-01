@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Create Account - Drip Apparel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="auth-background">
+  <div class="auth-container">
+    <h2>Create Account</h2>
+    <input type="text" placeholder="First Name" id="firstName" />
+    <input type="text" placeholder="Last Name" id="lastName" />
+    <input type="email" placeholder="Email Address" id="email" />
+  
+    <input type="password" placeholder="Create Password" id="newPassword" />
+    <button onclick="submitSignup()">Sign Up</button>
+    <a href="index.html">Back to Login</a>
+  </div>
+
+  <script>
+    function submitSignup() {
+      const firstName = document.getElementById("firstName").value;
+      const lastName = document.getElementById("lastName").value;
+      const email = document.getElementById("email").value;
+      const cellphone = document.getElementById("cellphone").value;
+      const password = document.getElementById("newPassword").value;
+
+      if (firstName && lastName && email && cellphone && password) {
+        alert("Account created successfully. You can now log in.");
+        window.location.href = "index.html";
+      } else {
+        alert("Please fill in all fields.");
+      }
+    }
+  </script>
+</body>
+</html>
+

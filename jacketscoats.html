@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tops - Drip Apparel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Drip Apparel</h1>
+    <div class="header-right">
+      <button onclick="window.location.href='index.html'">Back to Home</button>
+      <div class="cart" onclick="toggleCartDropdown()">
+        <i class="fas fa-shopping-cart fa-lg"></i>
+        <span class="cart-count" id="cartCount">0</span>
+        <div class="cart-dropdown" id="cartDropdown">
+          <div id="cartItems"></div>
+          <p>Total: R<span id="cartTotal">0.00</span></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-list">
+    <h2>Shop Bottoms</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/jacketscoats/coat1.png" alt="Anatomy Womens Grey Modular Jacket" />
+        <h4>Anatomy Womens Grey Modular Jacket</h4>
+        <p>R2000</p>
+        <button onclick="addToCart('Anatomy Womens Grey Modular Jacket', 2000)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/jacketscoats/coat2.png" alt="Markham Mens Smart Funnel Neck Twill Weave Grey Coat" />
+        <h4>Markham Mens Smart Funnel Neck Twill Weave Grey Coat</h4>
+        <p>R1200</p>
+        <button onclick="addToCart('Markham Mens Smart Funnel Neck Twill Weave Grey Coat', 1200)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/jacketscoats/jacket1.png" alt="Womens Cotton On Burgundy Sophie Faux Suede Bomber Jacket" />
+        <h4>Womens Cotton On Burgundy Sophie Faux Suede Bomber Jacket</h4>
+        <p>R900</p>
+        <button onclick="addToCart('Womens Cotton On Burgundy Sophie Faux Suede Bomber Jacket', 900)">Add to Cart</button>
+      </div>
+
+
+  <div class="product-card">
+        <img src="images/jacketscoats/jacket2.png" alt="Redbat Mens Black Embossed Bomber Jacket" />
+        <h4>Redbat Mens Black Embossed Bomber Jacket</h4>
+        <p>R1000</p>
+        <button onclick="addToCart('Redbat Mens Black Embossed Bomber Jacket', 1000)">Add to Cart</button>
+      </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

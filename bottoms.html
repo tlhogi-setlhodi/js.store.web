@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tops - Drip Apparel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Drip Apparel</h1>
+    <div class="header-right">
+      <button onclick="window.location.href='index.html'">Back to Home</button>
+      <div class="cart" onclick="toggleCartDropdown()">
+        <i class="fas fa-shopping-cart fa-lg"></i>
+        <span class="cart-count" id="cartCount">0</span>
+        <div class="cart-dropdown" id="cartDropdown">
+          <div id="cartItems"></div>
+          <p>Total: R<span id="cartTotal">0.00</span></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-list">
+    <h2>Shop Bottoms</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/bottoms/bottoms1.png" alt="Mens Ripstop Grey Wide Leg Pants" />
+        <h4>Mens Ripstop Grey Wide Leg Pants</h4>
+        <p>R550</p>
+        <button onclick="addToCart('Mens Ripstop Grey Wide Leg Pants', 550)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/bottoms/bottoms2.jpg" alt="Y2k Super Baggy Jean" />
+        <h4>Y2k Super Baggy Jean</h4>
+        <p>R900</p>
+        <button onclick="addToCart('Y2k Super Baggy Jean', 350)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/bottoms/bottoms3.png" alt="Stone Pleated Wide Leg Pants" />
+        <h4>Stone Pleated Wide Leg Pants</h4>
+        <p>R300</p>
+        <button onclick="addToCart('Stone Pleated Wide Leg Pants', 300)">Add to Cart</button>
+      </div>
+
+
+  <div class="product-card">
+        <img src="images/bottoms/bottoms4.png" alt="Wash Turn Up Wide Leg Jeans" />
+        <h4>Wash Turn Up Wide Leg Jeans</h4>
+        <p>R350</p>
+        <button onclick="addToCart('Wash Turn Up Wide Leg Jeans', 350)">Add to Cart</button>
+      </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

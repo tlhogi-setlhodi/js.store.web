@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Your Cart - Drip Apparel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h2>🛒 Drip Apparel Cart</h2>
+    <button onclick="window.location.href='index.html'">← Back to Shop</button>
+  </header>
+
+  <!-- Cart Display -->
+  <section class="cart-box">
+    <h3>Your Items</h3>
+    <div id="cart-items"></div>
+    <p id="cart-total">Total: R0.00</p>
+    <button onclick="clearCart()">Clear Cart</button>
+  </section>
+
+  <!-- Payment Section -->
+  <section class="payment-box">
+    <h3>Payment</h3>
+    <input type="text" id="cardName" placeholder="Name on Card" />
+    <input type="text" id="cardNumber" placeholder="Card Number" />
+    <input type="text" id="cardCVV" placeholder="CVV" />
+    <button onclick="processPayment()">Pay Now</button>
+  </section>
+
+  <script src="script.js"></script>
+  <script>
+    window.onload = updateCart;
+  </script>
+</body>
+</html>

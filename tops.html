@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tops - Drip Apparel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Drip Apparel</h1>
+    <div class="header-right">
+      <button onclick="window.location.href='index.html'">Back to Home</button>
+      <div class="cart" onclick="toggleCartDropdown()">
+        <i class="fas fa-shopping-cart fa-lg"></i>
+        <span class="cart-count" id="cartCount">0</span>
+        <div class="cart-dropdown" id="cartDropdown">
+          <div id="cartItems"></div>
+          <p>Total: R<span id="cartTotal">0.00</span></p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="product-list">
+    <h2>Shop Tops</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/tops/top1.png" alt="Mens Green Sports 43 Tee" />
+        <h4>Mens Green Sports 43 Tee</h4>
+        <p>R400</p>
+        <button onclick="addToCart('Mens Green Sports 43 Tee', 400)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/tops/top2.png" alt="Athletics Mens White Relaxed T-Shirt" />
+        <h4>Athletics Mens White Relaxed T-Shirt</h4>
+        <p>R350</p>
+        <button onclick="addToCart('Athletics Mens White Relaxed T-Shirt', 350)">Add to Cart</button>
+      </div>
+
+      <div class="product-card">
+        <img src="images/tops/top3.png" alt="Premium Boxy Graphic Tee" />
+        <h4>Premium Boxy Graphic Tee</h4>
+        <p>R300</p>
+        <button onclick="addToCart('Premium Boxy Graphic', 300)">Add to Cart</button>
+      </div>
+
+  <div class="product-card">
+        <img src="images/tops/top4 .png" alt="Womens Green Sports Tee" />
+        <h4>Womens Green Sports Tee</h4>
+        <p>R350</p>
+        <button onclick="addToCart('Womens Green Sports Tee', 350)">Add to Cart</button>
+      </div>
+
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
